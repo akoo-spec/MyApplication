@@ -1,0 +1,11 @@
+.gitignore
+/build/
+.idea/
+.gradle/
+/local.properties
+/.DS_Store
+*.iml
+*.hprof
+*.log
+*.apk
+*.ap_assemble
